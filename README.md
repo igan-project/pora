@@ -1,4 +1,4 @@
-<a href="https://pora.igan.dev"><img src="https://pora.igan.dev/og.png" alt="pora: repeating events that stay correct when you edit them" width="100%"></a>
+<a href="https://pora.igan.dev"><img src=".github/readme.png" alt="pora: repeating events that stay correct when you edit them" width="100%"></a>
 
 <p align="center">
   <a href="https://pora.igan.dev/glossary/"><b>GLOSSARY</b></a>
